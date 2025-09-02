@@ -1,0 +1,92 @@
+{
+  "@context": {
+    "@language": "en-us",
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "CIP119": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0119/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP119:body",
+      "@context": {
+        "references": {
+          "@id": "CIP119:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Identity": "CIP119:IdentityReference",
+            "Link": "CIP119:LinkReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP119:referenceHash",
+              "@context": {
+                "hashDigest": "CIP119:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "paymentAddress": "CIP119:paymentAddress",
+        "givenName": "CIP119:givenName",
+        "image": {
+          "@id": "CIP119:image",
+          "@context": {
+            "ImageObject": "https://schema.org/ImageObject",
+            "contentUrl": "CIP119:contentUrl",
+            "sha256": "CIP119:sha256"
+          }
+        },
+        "objectives": "CIP119:objectives",
+        "motivations": "CIP119:motivations",
+        "qualifications": "CIP119:qualifications",
+        "doNotList": "CIP119:doNotList"
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "hashAlgorithm": "blake2b-256",
+  "body": {
+    "givenName": "Jonathan Nikkel",
+    "image": {
+      "@type": "ImageObject",
+      "contentUrl": "https://pbs.twimg.com/profile_images/1158334010474553345/oI6vu-iy_400x400.jpg",
+      "sha256": "a78acdc13aa9b812264efe548924d8027ff2908567f8473a806094757b1fa60e"
+    },
+    "motivations": "Traditional financial and governmental systems are rigged in favor of old money. I favor a transparent decentralized future that empowers individuals to participate directly in their governance, and enables individuals to build updated societal foundations and functionality on a well thought out operating system.  I think that Cardano provides that OS.",
+    "objectives": "In my spare time, I'm working on creating a de-centralized agricultural future. Necessarily, this starts with a hardware solution, some of which is open source, and some of which will be produced as a consumer product. My very low cost hardware solution is now 5 years in the making, and the current version running in my garage is the 4th iteration. My hardware solution is in pursuit of both low pressure nutrient film techniques and higher pressure pneumatic aeroponic techniques. In this new and exciting high tech future, families can specialize and securely contract for and trade their fresh commodities within their local communities or broader distributors using #deag apps, which can arrange for either pickup or a manual or autonomous delivery.\n\nFun fact: A family can grow most of the fresh food they need to live within a 10' cube, and live a much richer and healthier culinary life in doing so than most do today!",
+    "paymentAddress": "addr1qywepxrsl8er3rsmqgguj50np5adh5a3txl84tv5epu7fsap4x0xxtc92pyjtuak0vyx6s3t2rml5srs9r9tz42pur2s8zpml5",
+    "qualifications": "Bachelors and Masters Degrees in Aerospace Engineering, with a Specialization in Astrodynamics and Satellite Navigation\nFull Stack and Embedded Systems Software Developer\nLarge Scale Systems Integration and Operations Engineer",
+    "references": [
+      {
+        "@type": "Link",
+        "label": "X",
+        "uri": "https://x.com/NikkelJonathan"
+      },
+      {
+        "@type": "Link",
+        "label": "LinkedIn",
+        "uri": "https://www.linkedin.com/in/jonathan-nikkel-41206916/"
+      },
+      {
+        "@type": "Identity",
+        "label": "X Bio",
+        "uri": "https://x.com/NikkelJonathan/bio"
+      }
+    ]
+  }
+}
